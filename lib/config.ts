@@ -12,7 +12,7 @@ export const siteConfig = {
    * email: full address, e.g. name@example.com
    */
   phone: '9767812750',
-  whatsapp: '9803380560',
+  whatsapp: '9779803380560',
   email: 'trinchhen272@gmail.com',
 } as const
 
