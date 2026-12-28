@@ -11,9 +11,9 @@ export const siteConfig = {
    * phone: international format with leading +, e.g. +9779812345678
    * email: full address, e.g. name@example.com
    */
-  phone: '[PHONE]',
-  whatsapp: '[WHATSAPP]',
-  email: '[EMAIL]',
+  phone: '9767812750',
+  whatsapp: '9803380560',
+  email: 'trinchhen272@gmail.com',
 } as const
 
 export const isPlaceholder = (value: string) => /^\[.+\]$/.test(value)
